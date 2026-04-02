@@ -8,3 +8,11 @@ This repository will serve as documentation for recorded speeds of LLMs in the a
 ## mistral-7b-openorca.Q4_0
 - Clocks in at 7.32 minutes
 - Solid outputs fit for use in the application
+
+## Llama 3 8B Instruct
+- Clocks in at 11.2 minutes
+- Solid outputs and really good for use in the application
+- Under Meta License
+
+## DeepSeek-R1-Distill-Qwen-1.5B
+- Not compatible for the functionality required of the application being developed.
